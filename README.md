@@ -4,7 +4,7 @@
 
 # MOHAMMED ARAZ
 
-**Graphic &amp; UI/UX Designer** · 📍 Erbil, Iraq
+**Graphic &amp; UI/UX Designer** · 📍 Erbil, Kurdistan
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117)](https://mohammed-portfolio-xi.vercel.app)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-0D1117?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0D1117)](https://www.instagram.com/mohammedaraz.n?hvrq=MWdyN3F0OHI1dW9vZA%3D%3D&utm_source=qr)
